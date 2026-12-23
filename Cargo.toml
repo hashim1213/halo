@@ -1,0 +1,34 @@
+[package]
+name = "halo-assistant"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "halo-assistant"
+path = "src/main.rs"
+
+[dependencies]
+eframe = "0.38"
+ureq = { version = "2", features = ["json"] }
+serde_json = "1"
+base64 = "0.22"
+image = { version = "0.25", default-features = false, features = ["png"] }
+cpal = "0.18"
+whisper-rs = "0.16"
+serde = { version = "1", features = ["derive"] }
+chrono = "0.4"
+global-hotkey = "0.11.0"
+raw-window-handle = "0.6"
+libc = "0.2"
+# Telling voices apart (speakers.rs); linked in, no extra libraries to ship.
+sherpa-rs = { version = "0.6.8", default-features = false, features = ["static", "download-binaries"] }
+
+[profile.release]
+opt-level = 3
+
+[target.'cfg(target_os = "macos")'.dependencies]
+winit = "0.30"
+screencapturekit = { version = "12", features = ["macos_14_0"] }
+whisper-rs = { version = "0.16", features = ["metal"] }
+objc2 = "0.6"
+block2 = "0.6"

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>Halo</string>
+  <key>CFBundleDisplayName</key><string>Halo</string>
+  <key>CFBundleIdentifier</key><string>com.halo.assistant</string>
+  <key>CFBundleExecutable</key><string>halo-assistant</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleVersion</key><string>1</string>
+  <key>CFBundleShortVersionString</key><string>0.1.0</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>CFBundleIconFile</key><string>Halo</string>
+  <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+  <key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Halo listens to your microphone to transcribe what you say during meetings.</string>
+  <key>NSAudioCaptureUsageDescription</key>
+  <string>Halo records call audio so it can transcribe what other people say.</string>
+  <key>NSScreenCaptureUsageDescription</key>
+  <string>Halo hears the other people on calls and can read your screen when you ask.</string>
+</dict>
+</plist>

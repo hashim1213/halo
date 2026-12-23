@@ -1,0 +1,6 @@
+[env]
+# Macs with only the Command Line Tools don't find the C++ standard headers
+# on their own.
+CXXFLAGS = "-I/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/usr/include/c++/v1"
+# The call-audio bridge needs macOS 14 or newer.
+MACOSX_DEPLOYMENT_TARGET = "14.0"

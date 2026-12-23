@@ -1,0 +1,8 @@
+/target
+# Local build tools (CMake); install CMake with Homebrew instead.
+/tools
+# Private notes, not part of the project.
+/MECHANICS.md
+/mechanics.json
+/shots
+.DS_Store
